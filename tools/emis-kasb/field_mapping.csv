@@ -1,0 +1,22 @@
+source_file,source_field,verified_source_meaning,target_openemis_area,mapping_status
+ik2026/rsik2026/rsik2026.DBF,IKOD,Institution identifier,Institution,needs schema confirmation
+ik2026/rsik2026/rsik2026.DBF,CNOM,Institution short name,Institution,needs schema confirmation
+ik2026/rsik2026/rsik2026.DBF,CNOM_PURA,Institution full name,Institution,needs schema confirmation
+ik2026/rsik2026/rsik2026.DBF,CADRESS,Institution address,Institution,needs schema confirmation
+ik2026/rsik2026/rsik2026.DBF,CE_MAIL,Institution email,Institution,needs schema confirmation
+ik2026/rsik2026/rsik2026.DBF,CNLICENSE,License number,Institution custom field,needs schema confirmation
+ik2026/rsik2026/rsik2026.DBF,NKOL_SINF,Classroom count,Infrastructure,needs schema confirmation
+ik2026/rsik2026/rsik2026.DBF,NKOMP,Computer count,Infrastructure,needs schema confirmation
+ik2026/ik00326/gxi00326.DBF,IKOD_MUAS,Institution reference,Institution,needs join verification
+ik2026/ik00326/gxi00326.DBF,CKOD_GURUH,Group code,Institution classes,needs schema confirmation
+ik2026/ik00326/gxi00326.DBF,IKOD_IHT,Specialty reference,Education programmes,needs join verification
+ik2026/ik00326/gxi00326.DBF,IKURS,Study year,Education programmes,needs schema confirmation
+ik2026/ik00326/gxi00326.DBF,NKOL_DON,Student-count indicator,Institution students,aggregation only
+ik2026/ik00326/kik00326.DBF,CFIO,Staff name,Staff,needs schema confirmation
+ik2026/ik00326/kik00326.DBF,IKOD_DOLJ,Position code,Staff position,needs codebook verification
+ik2026/ik00326/kik00326.DBF,NKOL_STAJO,Service duration indicator,Staff custom field,needs semantic verification
+spr/iht_ik.dbf,IKOD,Specialty identifier,Education programmes,needs join verification
+spr/iht_ik.dbf,CKOD,Specialty classification code,Education programmes,needs schema confirmation
+spr/iht_ik.dbf,CNOM,Specialty name,Education programmes,needs encoding verification
+spr/iht_ik.dbf,IKOD_SAMT,Training direction code,Education programmes,needs join verification
+spr/iht_ik.dbf,IGUR_IHT,Specialty group code,Education programmes,needs join verification
