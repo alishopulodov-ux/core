@@ -86,3 +86,14 @@ $routes->scope('/Institutions', ['plugin' => 'Institution'], function ($routes) 
 
     
 });
+
+
+// EMIS KASB institution passport: authenticated session-selected institution only.
+$routes->scope('/Institution', ['plugin' => 'Institution'], function (RouteBuilder $routes) {
+    $routes->connect(
+        '/KasbProfiles',
+        ['controller' => 'KasbProfiles', 'action' => 'index'],
+        ['_method' => 'GET|POST']
+    );
+});
+
